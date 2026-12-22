@@ -80,14 +80,9 @@ The skills are written in Brazilian Portuguese, and their names are too. You can
 <td width="33%" valign="top"><img src="docs/images/produto-3d.jpg" alt="Exploded view of a sphere with labeled parts"><br><b><a href="skills/produto-3d/SKILL.md">produto-3d</a></b><br>3D product. Studio lighting, 360° spins and exploded views in Blender, with a 2.5D mode without it.</td>
 <td width="33%" valign="top"><img src="docs/images/reels-motion.jpg" alt="A phone showing the sphere shaped into a leaf"><br><b><a href="skills/reels-motion/SKILL.md">reels-motion</a></b><br>Animated Reels. One object changes shape to follow each noun in the narration.</td>
 </tr>
-<tr>
-<td width="33%" valign="top"><img src="docs/images/modo-campanha.jpg" alt="Twelve ad variations in a grid"><br><b><a href="skills/modo-campanha/SKILL.md">modo-campanha</a></b><br>Campaign mode. Turns one brief into a grid of hooks, formats and calls to action.</td>
-<td width="33%"></td>
-<td width="33%"></td>
-</tr>
 </table>
 
-### Edit
+### Edit and adapt
 
 <table>
 <tr>
@@ -98,7 +93,7 @@ The skills are written in Brazilian Portuguese, and their names are too. You can
 <tr>
 <td width="33%" valign="top"><img src="docs/images/clonar-estilo.jpg" alt="A reference video next to a matched video"><br><b><a href="skills/clonar-estilo/SKILL.md">clonar-estilo</a></b><br>Style match. Measures the pace, zoom and color of a reference and applies them to your footage.</td>
 <td width="33%" valign="top"><img src="docs/images/beat-edit.jpg" alt="The word Drop with the sphere as the letter o"><br><b><a href="skills/beat-edit/SKILL.md">beat-edit</a></b><br>Beat edit. Cuts, zooms and giant words that land on the bass and the drop.</td>
-<td width="33%"></td>
+<td width="33%" valign="top"><img src="docs/images/modo-campanha.jpg" alt="Twelve ad variations in a grid"><br><b><a href="skills/modo-campanha/SKILL.md">modo-campanha</a></b><br>Campaign mode. Turns one brief into a grid of hooks, formats and calls to action.</td>
 </tr>
 </table>
 
