@@ -1,0 +1,1036 @@
+{
+  "nome": "Materiais PBR procedurais do pack",
+  "licenca": "MIT + Commons Clause (gerados proceduralmente para este pack)",
+  "tamanho_texturas_px": 512,
+  "tileavel": true,
+  "gerador": "scripts/make_materials.py",
+  "total": 54,
+  "materiais": [
+    {
+      "slug": "madeira-clara",
+      "nome": "Madeira clara",
+      "categoria": "madeira",
+      "cor_base": "#b98a5a",
+      "cor_secundaria": "#e2c298",
+      "cor_acento": "#8a5f38",
+      "metallic": 0.0,
+      "roughness": 0.62,
+      "transmission": 0.0,
+      "alpha": 1.0,
+      "texture_scale": 1.4,
+      "uso_sugerido": "móveis, fundos, caixas e cenografia quente",
+      "texturas": {
+        "diffuse": "madeira-clara/diffuse.png",
+        "roughness": "madeira-clara/roughness.png",
+        "bump": "madeira-clara/bump.png"
+      }
+    },
+    {
+      "slug": "madeira-escura",
+      "nome": "Madeira escura",
+      "categoria": "madeira",
+      "cor_base": "#4a2d1d",
+      "cor_secundaria": "#7a4b2c",
+      "cor_acento": "#2b170e",
+      "metallic": 0.0,
+      "roughness": 0.58,
+      "transmission": 0.0,
+      "alpha": 1.0,
+      "texture_scale": 1.4,
+      "uso_sugerido": "móveis premium, painéis e produto artesanal",
+      "texturas": {
+        "diffuse": "madeira-escura/diffuse.png",
+        "roughness": "madeira-escura/roughness.png",
+        "bump": "madeira-escura/bump.png"
+      }
+    },
+    {
+      "slug": "madeira-nogueira",
+      "nome": "Madeira nogueira",
+      "categoria": "madeira",
+      "cor_base": "#5d3a28",
+      "cor_secundaria": "#96684a",
+      "cor_acento": "#38200f",
+      "metallic": 0.0,
+      "roughness": 0.55,
+      "transmission": 0.0,
+      "alpha": 1.0,
+      "texture_scale": 1.5,
+      "uso_sugerido": "móveis, embalagens e superfícies editoriais",
+      "texturas": {
+        "diffuse": "madeira-nogueira/diffuse.png",
+        "roughness": "madeira-nogueira/roughness.png",
+        "bump": "madeira-nogueira/bump.png"
+      }
+    },
+    {
+      "slug": "bambu",
+      "nome": "Bambu",
+      "categoria": "madeira",
+      "cor_base": "#c8a86a",
+      "cor_secundaria": "#e8d39a",
+      "cor_acento": "#9a7a3e",
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "transmission": 0.0,
+      "alpha": 1.0,
+      "texture_scale": 2.0,
+      "uso_sugerido": "produtos naturais, tapetes e divisórias",
+      "texturas": {
+        "diffuse": "bambu/diffuse.png",
+        "roughness": "bambu/roughness.png",
+        "bump": "bambu/bump.png"
+      }
+    },
+    {
+      "slug": "marmore-branco",
+      "nome": "Mármore branco",
+      "categoria": "pedra",
+      "cor_base": "#e8e6e1",
+      "cor_secundaria": "#f7f5f0",
+      "cor_acento": "#8d9299",
+      "metallic": 0.0,
+      "roughness": 0.28,
+      "transmission": 0.0,
+      "alpha": 1.0,
+      "texture_scale": 1.1,
+      "uso_sugerido": "bancadas, cosméticos e fundos de luxo",
+      "texturas": {
+        "diffuse": "marmore-branco/diffuse.png",
+        "roughness": "marmore-branco/roughness.png",
+        "bump": "marmore-branco/bump.png"
+      }
+    },
+    {
+      "slug": "marmore-preto",
+      "nome": "Mármore preto",
+      "categoria": "pedra",
+      "cor_base": "#17181a",
+      "cor_secundaria": "#2c2e33",
+      "cor_acento": "#c9b98a",
+      "metallic": 0.0,
+      "roughness": 0.24,
+      "transmission": 0.0,
+      "alpha": 1.0,
+      "texture_scale": 1.1,
+      "uso_sugerido": "perfumes, joias e fundos dramáticos",
+      "texturas": {
+        "diffuse": "marmore-preto/diffuse.png",
+        "roughness": "marmore-preto/roughness.png",
+        "bump": "marmore-preto/bump.png"
+      }
+    },
+    {
+      "slug": "marmore-verde",
+      "nome": "Mármore verde",
+      "categoria": "pedra",
+      "cor_base": "#1e4038",
+      "cor_secundaria": "#35685a",
+      "cor_acento": "#d8e2d5",
+      "metallic": 0.0,
+      "roughness": 0.3,
+      "transmission": 0.0,
+      "alpha": 1.0,
+      "texture_scale": 1.1,
+      "uso_sugerido": "produtos premium e cenografia editorial",
+      "texturas": {
+        "diffuse": "marmore-verde/diffuse.png",
+        "roughness": "marmore-verde/roughness.png",
+        "bump": "marmore-verde/bump.png"
+      }
+    },
+    {
+      "slug": "marmore-rosa",
+      "nome": "Mármore rosa",
+      "categoria": "pedra",
+      "cor_base": "#d9b3ac",
+      "cor_secundaria": "#f0d8d2",
+      "cor_acento": "#9c6a63",
+      "metallic": 0.0,
+      "roughness": 0.32,
+      "transmission": 0.0,
+      "alpha": 1.0,
+      "texture_scale": 1.1,
+      "uso_sugerido": "beleza, papelaria e fundos suaves",
+      "texturas": {
+        "diffuse": "marmore-rosa/diffuse.png",
+        "roughness": "marmore-rosa/roughness.png",
+        "bump": "marmore-rosa/bump.png"
+      }
+    },
+    {
+      "slug": "granito-cinza",
+      "nome": "Granito cinza",
+      "categoria": "pedra",
+      "cor_base": "#777c82",
+      "cor_secundaria": "#a8adb2",
+      "cor_acento": "#3c4046",
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "transmission": 0.0,
+      "alpha": 1.0,
+      "texture_scale": 2.2,
+      "uso_sugerido": "bancadas, pisos e bases de produto",
+      "texturas": {
+        "diffuse": "granito-cinza/diffuse.png",
+        "roughness": "granito-cinza/roughness.png",
+        "bump": "granito-cinza/bump.png"
+      }
+    },
+    {
+      "slug": "ardosia",
+      "nome": "Ardósia",
+      "categoria": "pedra",
+      "cor_base": "#34383d",
+      "cor_secundaria": "#565d64",
+      "cor_acento": "#1d2024",
+      "metallic": 0.0,
+      "roughness": 0.68,
+      "transmission": 0.0,
+      "alpha": 1.0,
+      "texture_scale": 1.6,
+      "uso_sugerido": "fundos gastronômicos, telhados e painéis",
+      "texturas": {
+        "diffuse": "ardosia/diffuse.png",
+        "roughness": "ardosia/roughness.png",
+        "bump": "ardosia/bump.png"
+      }
+    },
+    {
+      "slug": "pedra-natural",
+      "nome": "Pedra natural",
+      "categoria": "pedra",
+      "cor_base": "#8a7f70",
+      "cor_secundaria": "#b3a693",
+      "cor_acento": "#5d5347",
+      "metallic": 0.0,
+      "roughness": 0.82,
+      "transmission": 0.0,
+      "alpha": 1.0,
+      "texture_scale": 1.5,
+      "uso_sugerido": "muros, bases rústicas e paisagismo",
+      "texturas": {
+        "diffuse": "pedra-natural/diffuse.png",
+        "roughness": "pedra-natural/roughness.png",
+        "bump": "pedra-natural/bump.png"
+      }
+    },
+    {
+      "slug": "concreto-claro",
+      "nome": "Concreto claro",
+      "categoria": "construcao",
+      "cor_base": "#a9a9a4",
+      "cor_secundaria": "#c6c6c0",
+      "cor_acento": "#7e7e78",
+      "metallic": 0.0,
+      "roughness": 0.86,
+      "transmission": 0.0,
+      "alpha": 1.0,
+      "texture_scale": 1.3,
+      "uso_sugerido": "fundos urbanos, arquitetura e streetwear",
+      "texturas": {
+        "diffuse": "concreto-claro/diffuse.png",
+        "roughness": "concreto-claro/roughness.png",
+        "bump": "concreto-claro/bump.png"
+      }
+    },
+    {
+      "slug": "concreto-escuro",
+      "nome": "Concreto escuro",
+      "categoria": "construcao",
+      "cor_base": "#55565a",
+      "cor_secundaria": "#74757a",
+      "cor_acento": "#333438",
+      "metallic": 0.0,
+      "roughness": 0.88,
+      "transmission": 0.0,
+      "alpha": 1.0,
+      "texture_scale": 1.3,
+      "uso_sugerido": "fundos industriais e produtos técnicos",
+      "texturas": {
+        "diffuse": "concreto-escuro/diffuse.png",
+        "roughness": "concreto-escuro/roughness.png",
+        "bump": "concreto-escuro/bump.png"
+      }
+    },
+    {
+      "slug": "tijolo-vermelho",
+      "nome": "Tijolo vermelho",
+      "categoria": "construcao",
+      "cor_base": "#8f4632",
+      "cor_secundaria": "#b4654a",
+      "cor_acento": "#cbb9a4",
+      "metallic": 0.0,
+      "roughness": 0.9,
+      "transmission": 0.0,
+      "alpha": 1.0,
+      "texture_scale": 1.0,
+      "uso_sugerido": "paredes, cenários urbanos e fachadas",
+      "texturas": {
+        "diffuse": "tijolo-vermelho/diffuse.png",
+        "roughness": "tijolo-vermelho/roughness.png",
+        "bump": "tijolo-vermelho/bump.png"
+      }
+    },
+    {
+      "slug": "tijolo-branco",
+      "nome": "Tijolo branco",
+      "categoria": "construcao",
+      "cor_base": "#d8d2c8",
+      "cor_secundaria": "#efe9df",
+      "cor_acento": "#a99f8f",
+      "metallic": 0.0,
+      "roughness": 0.84,
+      "transmission": 0.0,
+      "alpha": 1.0,
+      "texture_scale": 1.0,
+      "uso_sugerido": "interiores claros e fundos de lifestyle",
+      "texturas": {
+        "diffuse": "tijolo-branco/diffuse.png",
+        "roughness": "tijolo-branco/roughness.png",
+        "bump": "tijolo-branco/bump.png"
+      }
+    },
+    {
+      "slug": "azulejo-azul",
+      "nome": "Azulejo azul",
+      "categoria": "ceramica",
+      "cor_base": "#2f5f8f",
+      "cor_secundaria": "#5b8fbc",
+      "cor_acento": "#e8eef2",
+      "metallic": 0.0,
+      "roughness": 0.22,
+      "transmission": 0.0,
+      "alpha": 1.0,
+      "texture_scale": 1.0,
+      "uso_sugerido": "cozinhas, banheiros e fundos gráficos",
+      "texturas": {
+        "diffuse": "azulejo-azul/diffuse.png",
+        "roughness": "azulejo-azul/roughness.png",
+        "bump": "azulejo-azul/bump.png"
+      }
+    },
+    {
+      "slug": "terrazzo-claro",
+      "nome": "Terrazzo claro",
+      "categoria": "pedra",
+      "cor_base": "#ddd6ca",
+      "cor_secundaria": "#f2ede3",
+      "cor_acento": "#9c5b45",
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "transmission": 0.0,
+      "alpha": 1.0,
+      "texture_scale": 1.8,
+      "uso_sugerido": "bancadas, mesas e fundos de design",
+      "texturas": {
+        "diffuse": "terrazzo-claro/diffuse.png",
+        "roughness": "terrazzo-claro/roughness.png",
+        "bump": "terrazzo-claro/bump.png"
+      }
+    },
+    {
+      "slug": "terrazzo-escuro",
+      "nome": "Terrazzo escuro",
+      "categoria": "pedra",
+      "cor_base": "#33343a",
+      "cor_secundaria": "#4a4c54",
+      "cor_acento": "#c8a165",
+      "metallic": 0.0,
+      "roughness": 0.36,
+      "transmission": 0.0,
+      "alpha": 1.0,
+      "texture_scale": 1.8,
+      "uso_sugerido": "bares, cosméticos e superfícies premium",
+      "texturas": {
+        "diffuse": "terrazzo-escuro/diffuse.png",
+        "roughness": "terrazzo-escuro/roughness.png",
+        "bump": "terrazzo-escuro/bump.png"
+      }
+    },
+    {
+      "slug": "couro-marrom",
+      "nome": "Couro marrom",
+      "categoria": "couro",
+      "cor_base": "#6e4126",
+      "cor_secundaria": "#96603a",
+      "cor_acento": "#472812",
+      "metallic": 0.0,
+      "roughness": 0.58,
+      "transmission": 0.0,
+      "alpha": 1.0,
+      "texture_scale": 2.4,
+      "uso_sugerido": "bolsas, calçados, capas e acessórios",
+      "texturas": {
+        "diffuse": "couro-marrom/diffuse.png",
+        "roughness": "couro-marrom/roughness.png",
+        "bump": "couro-marrom/bump.png"
+      }
+    },
+    {
+      "slug": "couro-preto",
+      "nome": "Couro preto",
+      "categoria": "couro",
+      "cor_base": "#1c1c1e",
+      "cor_secundaria": "#343437",
+      "cor_acento": "#0c0c0d",
+      "metallic": 0.0,
+      "roughness": 0.52,
+      "transmission": 0.0,
+      "alpha": 1.0,
+      "texture_scale": 2.4,
+      "uso_sugerido": "jaquetas, bolsas e produtos premium",
+      "texturas": {
+        "diffuse": "couro-preto/diffuse.png",
+        "roughness": "couro-preto/roughness.png",
+        "bump": "couro-preto/bump.png"
+      }
+    },
+    {
+      "slug": "camurca-bege",
+      "nome": "Camurça bege",
+      "categoria": "couro",
+      "cor_base": "#b08a68",
+      "cor_secundaria": "#cbaa86",
+      "cor_acento": "#8a684a",
+      "metallic": 0.0,
+      "roughness": 0.94,
+      "transmission": 0.0,
+      "alpha": 1.0,
+      "texture_scale": 2.2,
+      "uso_sugerido": "calçados, bolsas e estofados",
+      "texturas": {
+        "diffuse": "camurca-bege/diffuse.png",
+        "roughness": "camurca-bege/roughness.png",
+        "bump": "camurca-bege/bump.png"
+      }
+    },
+    {
+      "slug": "denim-azul",
+      "nome": "Denim azul",
+      "categoria": "tecido",
+      "cor_base": "#2e4a73",
+      "cor_secundaria": "#4c6d99",
+      "cor_acento": "#d8dde2",
+      "metallic": 0.0,
+      "roughness": 0.92,
+      "transmission": 0.0,
+      "alpha": 1.0,
+      "texture_scale": 3.0,
+      "uso_sugerido": "jeans, jaquetas e moda streetwear",
+      "texturas": {
+        "diffuse": "denim-azul/diffuse.png",
+        "roughness": "denim-azul/roughness.png",
+        "bump": "denim-azul/bump.png"
+      }
+    },
+    {
+      "slug": "linho-natural",
+      "nome": "Linho natural",
+      "categoria": "tecido",
+      "cor_base": "#cbb99c",
+      "cor_secundaria": "#e2d5bc",
+      "cor_acento": "#a38d6c",
+      "metallic": 0.0,
+      "roughness": 0.95,
+      "transmission": 0.0,
+      "alpha": 1.0,
+      "texture_scale": 3.0,
+      "uso_sugerido": "roupas, cortinas e fundos orgânicos",
+      "texturas": {
+        "diffuse": "linho-natural/diffuse.png",
+        "roughness": "linho-natural/roughness.png",
+        "bump": "linho-natural/bump.png"
+      }
+    },
+    {
+      "slug": "tecido-algodao",
+      "nome": "Tecido de algodão",
+      "categoria": "tecido",
+      "cor_base": "#d9d4cc",
+      "cor_secundaria": "#efeae2",
+      "cor_acento": "#b5aa9c",
+      "metallic": 0.0,
+      "roughness": 0.96,
+      "transmission": 0.0,
+      "alpha": 1.0,
+      "texture_scale": 3.2,
+      "uso_sugerido": "camisetas, panos e produtos têxteis",
+      "texturas": {
+        "diffuse": "tecido-algodao/diffuse.png",
+        "roughness": "tecido-algodao/roughness.png",
+        "bump": "tecido-algodao/bump.png"
+      }
+    },
+    {
+      "slug": "veludo-verde",
+      "nome": "Veludo verde",
+      "categoria": "tecido",
+      "cor_base": "#173f33",
+      "cor_secundaria": "#2c6652",
+      "cor_acento": "#0c261e",
+      "metallic": 0.0,
+      "roughness": 0.98,
+      "transmission": 0.0,
+      "alpha": 1.0,
+      "texture_scale": 2.0,
+      "uso_sugerido": "estofados, moda e fundos luxuosos",
+      "texturas": {
+        "diffuse": "veludo-verde/diffuse.png",
+        "roughness": "veludo-verde/roughness.png",
+        "bump": "veludo-verde/bump.png"
+      }
+    },
+    {
+      "slug": "cetim-rosa",
+      "nome": "Cetim rosa",
+      "categoria": "tecido",
+      "cor_base": "#c98b9b",
+      "cor_secundaria": "#eec3cd",
+      "cor_acento": "#a56678",
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "transmission": 0.0,
+      "alpha": 1.0,
+      "texture_scale": 1.8,
+      "uso_sugerido": "lingerie, vestidos e beleza",
+      "texturas": {
+        "diffuse": "cetim-rosa/diffuse.png",
+        "roughness": "cetim-rosa/roughness.png",
+        "bump": "cetim-rosa/bump.png"
+      }
+    },
+    {
+      "slug": "tweed-cinza",
+      "nome": "Tweed cinza",
+      "categoria": "tecido",
+      "cor_base": "#6d6a66",
+      "cor_secundaria": "#98938c",
+      "cor_acento": "#45423f",
+      "metallic": 0.0,
+      "roughness": 0.97,
+      "transmission": 0.0,
+      "alpha": 1.0,
+      "texture_scale": 3.0,
+      "uso_sugerido": "casacos, bolsas e estofados clássicos",
+      "texturas": {
+        "diffuse": "tweed-cinza/diffuse.png",
+        "roughness": "tweed-cinza/roughness.png",
+        "bump": "tweed-cinza/bump.png"
+      }
+    },
+    {
+      "slug": "feltro-cinza",
+      "nome": "Feltro cinza",
+      "categoria": "tecido",
+      "cor_base": "#7b7d80",
+      "cor_secundaria": "#9a9c9f",
+      "cor_acento": "#5b5d60",
+      "metallic": 0.0,
+      "roughness": 0.99,
+      "transmission": 0.0,
+      "alpha": 1.0,
+      "texture_scale": 2.6,
+      "uso_sugerido": "artesanato, acústica e fundos neutros",
+      "texturas": {
+        "diffuse": "feltro-cinza/diffuse.png",
+        "roughness": "feltro-cinza/roughness.png",
+        "bump": "feltro-cinza/bump.png"
+      }
+    },
+    {
+      "slug": "palha-natural",
+      "nome": "Palha natural",
+      "categoria": "tecido",
+      "cor_base": "#c2a166",
+      "cor_secundaria": "#e0c48d",
+      "cor_acento": "#96753e",
+      "metallic": 0.0,
+      "roughness": 0.9,
+      "transmission": 0.0,
+      "alpha": 1.0,
+      "texture_scale": 2.4,
+      "uso_sugerido": "chapéus, bolsas e produtos artesanais",
+      "texturas": {
+        "diffuse": "palha-natural/diffuse.png",
+        "roughness": "palha-natural/roughness.png",
+        "bump": "palha-natural/bump.png"
+      }
+    },
+    {
+      "slug": "aco-escovado",
+      "nome": "Aço escovado",
+      "categoria": "metal",
+      "cor_base": "#9aa0a6",
+      "cor_secundaria": "#c9ced3",
+      "cor_acento": "#6e747b",
+      "metallic": 1.0,
+      "roughness": 0.34,
+      "transmission": 0.0,
+      "alpha": 1.0,
+      "texture_scale": 2.0,
+      "uso_sugerido": "eletrodomésticos, relógios e hardware",
+      "texturas": {
+        "diffuse": "aco-escovado/diffuse.png",
+        "roughness": "aco-escovado/roughness.png",
+        "bump": "aco-escovado/bump.png"
+      }
+    },
+    {
+      "slug": "ouro-escovado",
+      "nome": "Ouro escovado",
+      "categoria": "metal",
+      "cor_base": "#b98a3e",
+      "cor_secundaria": "#e5c476",
+      "cor_acento": "#8a6425",
+      "metallic": 1.0,
+      "roughness": 0.3,
+      "transmission": 0.0,
+      "alpha": 1.0,
+      "texture_scale": 2.0,
+      "uso_sugerido": "joias, embalagens premium e troféus",
+      "texturas": {
+        "diffuse": "ouro-escovado/diffuse.png",
+        "roughness": "ouro-escovado/roughness.png",
+        "bump": "ouro-escovado/bump.png"
+      }
+    },
+    {
+      "slug": "cobre-escovado",
+      "nome": "Cobre escovado",
+      "categoria": "metal",
+      "cor_base": "#9c5a3c",
+      "cor_secundaria": "#cf8a5f",
+      "cor_acento": "#6f3d26",
+      "metallic": 1.0,
+      "roughness": 0.36,
+      "transmission": 0.0,
+      "alpha": 1.0,
+      "texture_scale": 2.0,
+      "uso_sugerido": "utensílios, luminárias e detalhes",
+      "texturas": {
+        "diffuse": "cobre-escovado/diffuse.png",
+        "roughness": "cobre-escovado/roughness.png",
+        "bump": "cobre-escovado/bump.png"
+      }
+    },
+    {
+      "slug": "latao-polido",
+      "nome": "Latão polido",
+      "categoria": "metal",
+      "cor_base": "#a8843c",
+      "cor_secundaria": "#dec07a",
+      "cor_acento": "#7a5c24",
+      "metallic": 1.0,
+      "roughness": 0.22,
+      "transmission": 0.0,
+      "alpha": 1.0,
+      "texture_scale": 1.8,
+      "uso_sugerido": "ferragens, instrumentos e decoração",
+      "texturas": {
+        "diffuse": "latao-polido/diffuse.png",
+        "roughness": "latao-polido/roughness.png",
+        "bump": "latao-polido/bump.png"
+      }
+    },
+    {
+      "slug": "titanio-fosco",
+      "nome": "Titânio fosco",
+      "categoria": "metal",
+      "cor_base": "#7d8288",
+      "cor_secundaria": "#a6abb1",
+      "cor_acento": "#565b61",
+      "metallic": 1.0,
+      "roughness": 0.46,
+      "transmission": 0.0,
+      "alpha": 1.0,
+      "texture_scale": 2.0,
+      "uso_sugerido": "relógios, bikes e produtos técnicos",
+      "texturas": {
+        "diffuse": "titanio-fosco/diffuse.png",
+        "roughness": "titanio-fosco/roughness.png",
+        "bump": "titanio-fosco/bump.png"
+      }
+    },
+    {
+      "slug": "aluminio-anodizado",
+      "nome": "Alumínio anodizado",
+      "categoria": "metal",
+      "cor_base": "#3d5a78",
+      "cor_secundaria": "#6283a3",
+      "cor_acento": "#263c52",
+      "metallic": 0.9,
+      "roughness": 0.4,
+      "transmission": 0.0,
+      "alpha": 1.0,
+      "texture_scale": 1.8,
+      "uso_sugerido": "eletrônicos, garrafas e acessórios",
+      "texturas": {
+        "diffuse": "aluminio-anodizado/diffuse.png",
+        "roughness": "aluminio-anodizado/roughness.png",
+        "bump": "aluminio-anodizado/bump.png"
+      }
+    },
+    {
+      "slug": "zinco-galvanizado",
+      "nome": "Zinco galvanizado",
+      "categoria": "metal",
+      "cor_base": "#8d959b",
+      "cor_secundaria": "#bcc2c7",
+      "cor_acento": "#646c72",
+      "metallic": 0.9,
+      "roughness": 0.55,
+      "transmission": 0.0,
+      "alpha": 1.0,
+      "texture_scale": 1.6,
+      "uso_sugerido": "telhas, baldes e cenografia industrial",
+      "texturas": {
+        "diffuse": "zinco-galvanizado/diffuse.png",
+        "roughness": "zinco-galvanizado/roughness.png",
+        "bump": "zinco-galvanizado/bump.png"
+      }
+    },
+    {
+      "slug": "ferrugem",
+      "nome": "Ferrugem",
+      "categoria": "metal",
+      "cor_base": "#6e3d24",
+      "cor_secundaria": "#a35c2e",
+      "cor_acento": "#3c2417",
+      "metallic": 0.25,
+      "roughness": 0.95,
+      "transmission": 0.0,
+      "alpha": 1.0,
+      "texture_scale": 1.8,
+      "uso_sugerido": "sucata, cenários pós-apocalípticos e textura grunge",
+      "texturas": {
+        "diffuse": "ferrugem/diffuse.png",
+        "roughness": "ferrugem/roughness.png",
+        "bump": "ferrugem/bump.png"
+      }
+    },
+    {
+      "slug": "aco-corten",
+      "nome": "Aço corten",
+      "categoria": "metal",
+      "cor_base": "#7a4a2f",
+      "cor_secundaria": "#a86a42",
+      "cor_acento": "#4e2e1c",
+      "metallic": 0.45,
+      "roughness": 0.82,
+      "transmission": 0.0,
+      "alpha": 1.0,
+      "texture_scale": 1.5,
+      "uso_sugerido": "fachadas, esculturas e paisagismo",
+      "texturas": {
+        "diffuse": "aco-corten/diffuse.png",
+        "roughness": "aco-corten/roughness.png",
+        "bump": "aco-corten/bump.png"
+      }
+    },
+    {
+      "slug": "fibra-carbono",
+      "nome": "Fibra de carbono",
+      "categoria": "composto",
+      "cor_base": "#17181a",
+      "cor_secundaria": "#33363b",
+      "cor_acento": "#050607",
+      "metallic": 0.35,
+      "roughness": 0.38,
+      "transmission": 0.0,
+      "alpha": 1.0,
+      "texture_scale": 3.0,
+      "uso_sugerido": "automotivo, bikes, cases e esporte",
+      "texturas": {
+        "diffuse": "fibra-carbono/diffuse.png",
+        "roughness": "fibra-carbono/roughness.png",
+        "bump": "fibra-carbono/bump.png"
+      }
+    },
+    {
+      "slug": "plastico-fosco",
+      "nome": "Plástico fosco",
+      "categoria": "plastico",
+      "cor_base": "#d8d8d8",
+      "cor_secundaria": "#f0f0f0",
+      "cor_acento": "#b8b8b8",
+      "metallic": 0.0,
+      "roughness": 0.72,
+      "transmission": 0.0,
+      "alpha": 1.0,
+      "texture_scale": 2.0,
+      "uso_sugerido": "embalagens, brinquedos e eletrônicos",
+      "texturas": {
+        "diffuse": "plastico-fosco/diffuse.png",
+        "roughness": "plastico-fosco/roughness.png",
+        "bump": "plastico-fosco/bump.png"
+      }
+    },
+    {
+      "slug": "plastico-brilhante",
+      "nome": "Plástico brilhante",
+      "categoria": "plastico",
+      "cor_base": "#22252a",
+      "cor_secundaria": "#3a3e45",
+      "cor_acento": "#111317",
+      "metallic": 0.0,
+      "roughness": 0.18,
+      "transmission": 0.0,
+      "alpha": 1.0,
+      "texture_scale": 2.0,
+      "uso_sugerido": "eletrônicos, cosméticos e eletrodomésticos",
+      "texturas": {
+        "diffuse": "plastico-brilhante/diffuse.png",
+        "roughness": "plastico-brilhante/roughness.png",
+        "bump": "plastico-brilhante/bump.png"
+      }
+    },
+    {
+      "slug": "acrilico-vermelho",
+      "nome": "Acrílico vermelho",
+      "categoria": "plastico",
+      "cor_base": "#a51f2d",
+      "cor_secundaria": "#d64552",
+      "cor_acento": "#6f1220",
+      "metallic": 0.0,
+      "roughness": 0.12,
+      "transmission": 0.25,
+      "alpha": 1.0,
+      "texture_scale": 1.4,
+      "uso_sugerido": "displays, placas e produtos coloridos",
+      "texturas": {
+        "diffuse": "acrilico-vermelho/diffuse.png",
+        "roughness": "acrilico-vermelho/roughness.png",
+        "bump": "acrilico-vermelho/bump.png"
+      }
+    },
+    {
+      "slug": "borracha-preta",
+      "nome": "Borracha preta",
+      "categoria": "borracha",
+      "cor_base": "#1e1f21",
+      "cor_secundaria": "#323438",
+      "cor_acento": "#101112",
+      "metallic": 0.0,
+      "roughness": 0.92,
+      "transmission": 0.0,
+      "alpha": 1.0,
+      "texture_scale": 2.6,
+      "uso_sugerido": "pneus, solas, grips e vedações",
+      "texturas": {
+        "diffuse": "borracha-preta/diffuse.png",
+        "roughness": "borracha-preta/roughness.png",
+        "bump": "borracha-preta/bump.png"
+      }
+    },
+    {
+      "slug": "espuma-cinza",
+      "nome": "Espuma cinza",
+      "categoria": "borracha",
+      "cor_base": "#8b8e91",
+      "cor_secundaria": "#aeb1b4",
+      "cor_acento": "#66696c",
+      "metallic": 0.0,
+      "roughness": 0.99,
+      "transmission": 0.0,
+      "alpha": 1.0,
+      "texture_scale": 2.8,
+      "uso_sugerido": "embalagens, colchões e isolamento",
+      "texturas": {
+        "diffuse": "espuma-cinza/diffuse.png",
+        "roughness": "espuma-cinza/roughness.png",
+        "bump": "espuma-cinza/bump.png"
+      }
+    },
+    {
+      "slug": "vinil-preto",
+      "nome": "Vinil preto",
+      "categoria": "plastico",
+      "cor_base": "#202124",
+      "cor_secundaria": "#37393e",
+      "cor_acento": "#121316",
+      "metallic": 0.0,
+      "roughness": 0.45,
+      "transmission": 0.0,
+      "alpha": 1.0,
+      "texture_scale": 2.8,
+      "uso_sugerido": "discos, capas, bancos e revestimentos",
+      "texturas": {
+        "diffuse": "vinil-preto/diffuse.png",
+        "roughness": "vinil-preto/roughness.png",
+        "bump": "vinil-preto/bump.png"
+      }
+    },
+    {
+      "slug": "papel-kraft",
+      "nome": "Papel kraft",
+      "categoria": "papel",
+      "cor_base": "#b08a5e",
+      "cor_secundaria": "#caa87c",
+      "cor_acento": "#8a6844",
+      "metallic": 0.0,
+      "roughness": 0.94,
+      "transmission": 0.0,
+      "alpha": 1.0,
+      "texture_scale": 2.2,
+      "uso_sugerido": "embalagens, caixas e papelaria artesanal",
+      "texturas": {
+        "diffuse": "papel-kraft/diffuse.png",
+        "roughness": "papel-kraft/roughness.png",
+        "bump": "papel-kraft/bump.png"
+      }
+    },
+    {
+      "slug": "papel-branco",
+      "nome": "Papel branco",
+      "categoria": "papel",
+      "cor_base": "#eceae4",
+      "cor_secundaria": "#f8f6f0",
+      "cor_acento": "#d2cec2",
+      "metallic": 0.0,
+      "roughness": 0.9,
+      "transmission": 0.0,
+      "alpha": 1.0,
+      "texture_scale": 2.2,
+      "uso_sugerido": "livros, cartões e fundos limpos",
+      "texturas": {
+        "diffuse": "papel-branco/diffuse.png",
+        "roughness": "papel-branco/roughness.png",
+        "bump": "papel-branco/bump.png"
+      }
+    },
+    {
+      "slug": "cortica",
+      "nome": "Cortiça",
+      "categoria": "natural",
+      "cor_base": "#b58a5c",
+      "cor_secundaria": "#d3ac7c",
+      "cor_acento": "#7d5a36",
+      "metallic": 0.0,
+      "roughness": 0.92,
+      "transmission": 0.0,
+      "alpha": 1.0,
+      "texture_scale": 2.4,
+      "uso_sugerido": "rolhas, quadros, bases e decoração",
+      "texturas": {
+        "diffuse": "cortica/diffuse.png",
+        "roughness": "cortica/roughness.png",
+        "bump": "cortica/bump.png"
+      }
+    },
+    {
+      "slug": "ceramica-branca",
+      "nome": "Cerâmica branca",
+      "categoria": "ceramica",
+      "cor_base": "#e9e7e2",
+      "cor_secundaria": "#f7f5f0",
+      "cor_acento": "#c9c4b8",
+      "metallic": 0.0,
+      "roughness": 0.2,
+      "transmission": 0.0,
+      "alpha": 1.0,
+      "texture_scale": 1.6,
+      "uso_sugerido": "louças, vasos e sanitários",
+      "texturas": {
+        "diffuse": "ceramica-branca/diffuse.png",
+        "roughness": "ceramica-branca/roughness.png",
+        "bump": "ceramica-branca/bump.png"
+      }
+    },
+    {
+      "slug": "ceramica-terracota",
+      "nome": "Cerâmica terracota",
+      "categoria": "ceramica",
+      "cor_base": "#a65c40",
+      "cor_secundaria": "#c47e5c",
+      "cor_acento": "#7d4129",
+      "metallic": 0.0,
+      "roughness": 0.62,
+      "transmission": 0.0,
+      "alpha": 1.0,
+      "texture_scale": 1.8,
+      "uso_sugerido": "vasos, telhas e artesanato",
+      "texturas": {
+        "diffuse": "ceramica-terracota/diffuse.png",
+        "roughness": "ceramica-terracota/roughness.png",
+        "bump": "ceramica-terracota/bump.png"
+      }
+    },
+    {
+      "slug": "vidro-fosco",
+      "nome": "Vidro fosco",
+      "categoria": "vidro",
+      "cor_base": "#cfd8d6",
+      "cor_secundaria": "#eef3f1",
+      "cor_acento": "#9fb0ac",
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "transmission": 0.85,
+      "alpha": 1.0,
+      "texture_scale": 1.6,
+      "uso_sugerido": "divisórias, luminárias e embalagens",
+      "texturas": {
+        "diffuse": "vidro-fosco/diffuse.png",
+        "roughness": "vidro-fosco/roughness.png",
+        "bump": "vidro-fosco/bump.png"
+      }
+    },
+    {
+      "slug": "areia",
+      "nome": "Areia",
+      "categoria": "natural",
+      "cor_base": "#c9ab7c",
+      "cor_secundaria": "#e4cc9e",
+      "cor_acento": "#a18155",
+      "metallic": 0.0,
+      "roughness": 0.98,
+      "transmission": 0.0,
+      "alpha": 1.0,
+      "texture_scale": 2.6,
+      "uso_sugerido": "praias, dunas e fundos naturais",
+      "texturas": {
+        "diffuse": "areia/diffuse.png",
+        "roughness": "areia/roughness.png",
+        "bump": "areia/bump.png"
+      }
+    },
+    {
+      "slug": "grama-sintetica",
+      "nome": "Grama sintética",
+      "categoria": "natural",
+      "cor_base": "#2e6b34",
+      "cor_secundaria": "#4c9448",
+      "cor_acento": "#1c4722",
+      "metallic": 0.0,
+      "roughness": 0.96,
+      "transmission": 0.0,
+      "alpha": 1.0,
+      "texture_scale": 3.0,
+      "uso_sugerido": "campos, jardins e cenários esportivos",
+      "texturas": {
+        "diffuse": "grama-sintetica/diffuse.png",
+        "roughness": "grama-sintetica/roughness.png",
+        "bump": "grama-sintetica/bump.png"
+      }
+    },
+    {
+      "slug": "neve-gelo",
+      "nome": "Neve e gelo",
+      "categoria": "natural",
+      "cor_base": "#dfe9ee",
+      "cor_secundaria": "#f7fbfd",
+      "cor_acento": "#aec6d2",
+      "metallic": 0.0,
+      "roughness": 0.55,
+      "transmission": 0.0,
+      "alpha": 1.0,
+      "texture_scale": 1.8,
+      "uso_sugerido": "inverno, bebidas geladas e paisagens",
+      "texturas": {
+        "diffuse": "neve-gelo/diffuse.png",
+        "roughness": "neve-gelo/roughness.png",
+        "bump": "neve-gelo/bump.png"
+      }
+    }
+  ]
+}

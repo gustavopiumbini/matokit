@@ -1,0 +1,351 @@
+arquivo,categoria,duracao_s,sync_point_s,uso_sugerido,nivel_pico_dbfs,sample_rate_hz,canais,bits,origem,licenca
+transicoes-whoosh/chicote-ar.wav,transicoes-whoosh,0.3,0.21,transição entre cenas / movimento de câmera,-2.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+transicoes-whoosh/passagem-camera.wav,transicoes-whoosh,0.5,0.25,transição entre cenas / movimento de câmera,-2.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+transicoes-whoosh/swoosh-curto.wav,transicoes-whoosh,0.22,0.11,transição entre cenas / movimento de câmera,-2.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+transicoes-whoosh/swoosh-duplo.wav,transicoes-whoosh,0.8,0.28,transição entre cenas / movimento de câmera,-2.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+transicoes-whoosh/swoosh-papel.wav,transicoes-whoosh,0.4,0.2,transição entre cenas / movimento de câmera,-2.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+transicoes-whoosh/whoosh-agua.wav,transicoes-whoosh,0.9,0.45,transição entre cenas / movimento de câmera,-2.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+transicoes-whoosh/whoosh-agudo.wav,transicoes-whoosh,0.45,0.248,transição entre cenas / movimento de câmera,-2.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+transicoes-whoosh/whoosh-descida.wav,transicoes-whoosh,0.9,0.225,transição entre cenas / movimento de câmera,-2.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+transicoes-whoosh/whoosh-final-suave.wav,transicoes-whoosh,1.0,0.3,transição entre cenas / movimento de câmera,-2.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+transicoes-whoosh/whoosh-fogo.wav,transicoes-whoosh,0.8,0.44,transição entre cenas / movimento de câmera,-2.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+transicoes-whoosh/whoosh-forte.wav,transicoes-whoosh,0.65,0.39,transição entre cenas / movimento de câmera,-2.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+transicoes-whoosh/whoosh-grave.wav,transicoes-whoosh,0.7,0.385,transição entre cenas / movimento de câmera,-2.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+transicoes-whoosh/whoosh-lento.wav,transicoes-whoosh,1.1,0.55,transição entre cenas / movimento de câmera,-2.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+transicoes-whoosh/whoosh-longo-cinema.wav,transicoes-whoosh,1.8,0.99,transição entre cenas / movimento de câmera,-2.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+transicoes-whoosh/whoosh-medio.wav,transicoes-whoosh,0.6,0.33,transição entre cenas / movimento de câmera,-2.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+transicoes-whoosh/whoosh-metalico.wav,transicoes-whoosh,0.55,0.303,transição entre cenas / movimento de câmera,-2.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+transicoes-whoosh/whoosh-orbita.wav,transicoes-whoosh,1.2,0.6,transição entre cenas / movimento de câmera,-2.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+transicoes-whoosh/whoosh-rapido.wav,transicoes-whoosh,0.35,0.193,transição entre cenas / movimento de câmera,-2.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+transicoes-whoosh/whoosh-reverso.wav,transicoes-whoosh,0.6,0.21,transição entre cenas / movimento de câmera,-2.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+transicoes-whoosh/whoosh-suave.wav,transicoes-whoosh,0.8,0.4,transição entre cenas / movimento de câmera,-2.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+transicoes-whoosh/whoosh-subida.wav,transicoes-whoosh,0.9,0.72,transição entre cenas / movimento de câmera,-2.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+transicoes-whoosh/whoosh-triplo.wav,transicoes-whoosh,1.1,0.33,transição entre cenas / movimento de câmera,-2.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+transicoes-whoosh/whoosh-vento.wav,transicoes-whoosh,1.4,0.7,transição entre cenas / movimento de câmera,-2.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+transicoes-whoosh/whoosh-zoom-in.wav,transicoes-whoosh,0.7,0.595,transição entre cenas / movimento de câmera,-2.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+transicoes-whoosh/whoosh-zoom-out.wav,transicoes-whoosh,0.7,0.14,transição entre cenas / movimento de câmera,-2.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+impactos/batida-caixa.wav,impactos,0.45,0.01,impacto / revelação / corte seco,-1.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+impactos/batida-coracao-forte.wav,impactos,1.14,0.01,impacto / revelação / corte seco,-1.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+impactos/batida-porta.wav,impactos,0.6,0.01,impacto / revelação / corte seco,-1.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+impactos/boom-curto.wav,impactos,0.5,0.01,impacto / revelação / corte seco,-1.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+impactos/boom-duplo.wav,impactos,1.14,0.01,impacto / revelação / corte seco,-1.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+impactos/boom-grave.wav,impactos,1.6,0.01,impacto / revelação / corte seco,-1.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+impactos/boom-medio.wav,impactos,1.1,0.01,impacto / revelação / corte seco,-1.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+impactos/chute-bola.wav,impactos,0.4,0.01,impacto / revelação / corte seco,-1.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+impactos/estrondo.wav,impactos,2.2,0.01,impacto / revelação / corte seco,-1.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+impactos/impacto-agua.wav,impactos,0.6,0.01,impacto / revelação / corte seco,-1.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+impactos/impacto-final.wav,impactos,2.6,0.01,impacto / revelação / corte seco,-1.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+impactos/impacto-gelo.wav,impactos,0.7,0.01,impacto / revelação / corte seco,-1.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+impactos/impacto-madeira.wav,impactos,0.35,0.01,impacto / revelação / corte seco,-1.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+impactos/impacto-metal.wav,impactos,0.9,0.01,impacto / revelação / corte seco,-1.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+impactos/impacto-pedra.wav,impactos,0.5,0.01,impacto / revelação / corte seco,-1.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+impactos/impacto-plastico.wav,impactos,0.25,0.01,impacto / revelação / corte seco,-1.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+impactos/impacto-reverso.wav,impactos,0.9,0.85,impacto / revelação / corte seco,-1.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+impactos/impacto-seco.wav,impactos,0.35,0.01,impacto / revelação / corte seco,-1.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+impactos/impacto-terra.wav,impactos,1.0,0.01,impacto / revelação / corte seco,-1.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+impactos/impacto-vidro.wav,impactos,0.5,0.01,impacto / revelação / corte seco,-1.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+impactos/queda-pesada.wav,impactos,0.9,0.01,impacto / revelação / corte seco,-1.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+impactos/soco-cartoon.wav,impactos,0.35,0.01,impacto / revelação / corte seco,-1.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+impactos/soco.wav,impactos,0.3,0.01,impacto / revelação / corte seco,-1.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+impactos/tambor-grave.wav,impactos,0.8,0.01,impacto / revelação / corte seco,-1.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+impactos/tapa.wav,impactos,0.18,0.01,impacto / revelação / corte seco,-1.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+risers-e-quedas/descida-alarme.wav,risers-e-quedas,1.4,0.02,queda / alívio cômico,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+risers-e-quedas/queda-cartoon.wav,risers-e-quedas,0.9,0.02,queda / alívio cômico,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+risers-e-quedas/queda-digital.wav,risers-e-quedas,0.8,0.02,queda / alívio cômico,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+risers-e-quedas/queda-longa.wav,risers-e-quedas,2.4,0.02,queda / alívio cômico,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+risers-e-quedas/queda-ruido.wav,risers-e-quedas,1.0,0.02,queda / alívio cômico,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+risers-e-quedas/queda-sub.wav,risers-e-quedas,1.8,0.02,queda / alívio cômico,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+risers-e-quedas/queda-tom.wav,risers-e-quedas,1.2,0.02,queda / alívio cômico,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+risers-e-quedas/queda-vento.wav,risers-e-quedas,1.6,0.02,queda / alívio cômico,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+risers-e-quedas/riser-corda.wav,risers-e-quedas,2.4,2.37,subida de tensão antes da revelação,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+risers-e-quedas/riser-coro.wav,risers-e-quedas,2.8,2.77,subida de tensão antes da revelação,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+risers-e-quedas/riser-curto-impacto.wav,risers-e-quedas,0.6,0.57,subida de tensão antes da revelação,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+risers-e-quedas/riser-digital.wav,risers-e-quedas,1.2,1.17,subida de tensão antes da revelação,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+risers-e-quedas/riser-final-trailer.wav,risers-e-quedas,3.2,3.17,subida de tensão antes da revelação,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+risers-e-quedas/riser-metalico.wav,risers-e-quedas,1.8,1.77,subida de tensão antes da revelação,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+risers-e-quedas/riser-pulso.wav,risers-e-quedas,2.0,1.97,subida de tensão antes da revelação,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+risers-e-quedas/riser-reverso-prato.wav,risers-e-quedas,1.8,1.77,subida de tensão antes da revelação,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+risers-e-quedas/riser-ruido-1s.wav,risers-e-quedas,1.0,0.97,subida de tensão antes da revelação,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+risers-e-quedas/riser-ruido-2s.wav,risers-e-quedas,2.0,1.97,subida de tensão antes da revelação,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+risers-e-quedas/riser-sintetizador.wav,risers-e-quedas,2.2,2.17,subida de tensão antes da revelação,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+risers-e-quedas/riser-sub-grave.wav,risers-e-quedas,2.6,2.57,subida de tensão antes da revelação,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+risers-e-quedas/riser-tensao.wav,risers-e-quedas,3.0,2.97,subida de tensão antes da revelação,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+risers-e-quedas/riser-tom.wav,risers-e-quedas,1.6,1.57,subida de tensão antes da revelação,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+risers-e-quedas/riser-vento.wav,risers-e-quedas,2.0,1.97,subida de tensão antes da revelação,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+risers-e-quedas/subida-alarme.wav,risers-e-quedas,1.4,1.37,subida de tensão antes da revelação,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+risers-e-quedas/subida-cartoon.wav,risers-e-quedas,0.7,0.67,subida de tensão antes da revelação,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+interface-ui/alerta.wav,interface-ui,0.24,0.01,interface / notificação / confirmação,-4.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+interface-ui/avancar.wav,interface-ui,0.24,0.01,interface / notificação / confirmação,-4.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+interface-ui/blip-duplo.wav,interface-ui,0.16,0.01,interface / notificação / confirmação,-4.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+interface-ui/blip.wav,interface-ui,0.09,0.01,interface / notificação / confirmação,-4.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+interface-ui/carregando-fim.wav,interface-ui,0.36,0.01,interface / notificação / confirmação,-4.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+interface-ui/clique-suave.wav,interface-ui,0.06,0.01,interface / notificação / confirmação,-4.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+interface-ui/clique-ui.wav,interface-ui,0.05,0.01,interface / notificação / confirmação,-4.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+interface-ui/confirmacao.wav,interface-ui,0.28,0.01,interface / notificação / confirmação,-4.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+interface-ui/ding-grave.wav,interface-ui,0.55,0.01,interface / notificação / confirmação,-4.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+interface-ui/ding.wav,interface-ui,0.5,0.01,interface / notificação / confirmação,-4.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+interface-ui/erro-suave.wav,interface-ui,0.3,0.01,interface / notificação / confirmação,-4.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+interface-ui/erro.wav,interface-ui,0.32,0.01,interface / notificação / confirmação,-4.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+interface-ui/mensagem-enviada.wav,interface-ui,0.27,0.01,interface / notificação / confirmação,-4.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+interface-ui/mensagem-recebida.wav,interface-ui,0.2,0.01,interface / notificação / confirmação,-4.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+interface-ui/notificacao-suave.wav,interface-ui,0.32,0.01,interface / notificação / confirmação,-4.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+interface-ui/notificacao.wav,interface-ui,0.28,0.01,interface / notificação / confirmação,-4.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+interface-ui/pop-agudo.wav,interface-ui,0.08,0.01,interface / notificação / confirmação,-4.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+interface-ui/pop-grave.wav,interface-ui,0.1,0.01,interface / notificação / confirmação,-4.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+interface-ui/pop.wav,interface-ui,0.09,0.01,interface / notificação / confirmação,-4.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+interface-ui/sucesso-curto.wav,interface-ui,0.22,0.01,interface / notificação / confirmação,-4.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+interface-ui/sucesso.wav,interface-ui,0.39,0.01,interface / notificação / confirmação,-4.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+interface-ui/swipe-blip.wav,interface-ui,0.12,0.01,interface / notificação / confirmação,-4.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+interface-ui/toggle-desliga.wav,interface-ui,0.14,0.01,interface / notificação / confirmação,-4.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+interface-ui/toggle-liga.wav,interface-ui,0.14,0.01,interface / notificação / confirmação,-4.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+interface-ui/voltar.wav,interface-ui,0.24,0.01,interface / notificação / confirmação,-4.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+teclado-e-mouse/backspace.wav,teclado-e-mouse,0.09,0.005,digitação / clique em tela,-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+teclado-e-mouse/barra-espaco.wav,teclado-e-mouse,0.09,0.005,digitação / clique em tela,-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+teclado-e-mouse/clique-direito.wav,teclado-e-mouse,0.09,0.005,digitação / clique em tela,-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+teclado-e-mouse/clique-mouse-solto.wav,teclado-e-mouse,0.25,0.005,digitação / clique em tela,-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+teclado-e-mouse/clique-mouse.wav,teclado-e-mouse,0.25,0.005,digitação / clique em tela,-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+teclado-e-mouse/cliques-seguidos.wav,teclado-e-mouse,0.99,0.01,digitação em tela / bastidor de computador,-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+teclado-e-mouse/digitacao-com-enter.wav,teclado-e-mouse,0.95,0.01,digitação em tela / bastidor de computador,-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+teclado-e-mouse/digitacao-com-espacos.wav,teclado-e-mouse,1.17,0.01,digitação em tela / bastidor de computador,-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+teclado-e-mouse/digitacao-final-enter.wav,teclado-e-mouse,0.87,0.01,digitação em tela / bastidor de computador,-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+teclado-e-mouse/digitacao-frase.wav,teclado-e-mouse,1.5,0.01,digitação em tela / bastidor de computador,-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+teclado-e-mouse/digitacao-lenta.wav,teclado-e-mouse,1.43,0.01,digitação em tela / bastidor de computador,-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+teclado-e-mouse/digitacao-mecanica-forte.wav,teclado-e-mouse,0.99,0.01,digitação em tela / bastidor de computador,-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+teclado-e-mouse/digitacao-media.wav,teclado-e-mouse,1.14,0.01,digitação em tela / bastidor de computador,-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+teclado-e-mouse/digitacao-rapida.wav,teclado-e-mouse,0.92,0.01,digitação em tela / bastidor de computador,-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+teclado-e-mouse/digitacao-suave-longa.wav,teclado-e-mouse,1.91,0.01,digitação em tela / bastidor de computador,-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+teclado-e-mouse/enter.wav,teclado-e-mouse,0.09,0.005,digitação / clique em tela,-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+teclado-e-mouse/mouse-arrastar.wav,teclado-e-mouse,0.69,0.01,digitação em tela / bastidor de computador,-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+teclado-e-mouse/scroll-continuo.wav,teclado-e-mouse,0.95,0.01,digitação em tela / bastidor de computador,-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+teclado-e-mouse/scroll-tick.wav,teclado-e-mouse,0.09,0.005,digitação / clique em tela,-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+teclado-e-mouse/tecla-aguda.wav,teclado-e-mouse,0.09,0.005,digitação / clique em tela,-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+teclado-e-mouse/tecla-grave.wav,teclado-e-mouse,0.09,0.005,digitação / clique em tela,-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+teclado-e-mouse/tecla-laptop.wav,teclado-e-mouse,0.09,0.005,digitação / clique em tela,-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+teclado-e-mouse/tecla-mecanica.wav,teclado-e-mouse,0.09,0.005,digitação / clique em tela,-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+teclado-e-mouse/tecla-suave.wav,teclado-e-mouse,0.09,0.005,digitação / clique em tela,-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+teclado-e-mouse/teclas-aleatorias.wav,teclado-e-mouse,0.995,0.01,digitação em tela / bastidor de computador,-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+digital-e-glitch/bitcrush-arp.wav,digital-e-glitch,0.8,0.01,glitch / tecnologia / corte digital,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+digital-e-glitch/buffering.wav,digital-e-glitch,1.38,0.01,glitch / tecnologia / corte digital,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+digital-e-glitch/corte-digital.wav,digital-e-glitch,0.22,0.01,glitch / tecnologia / corte digital,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+digital-e-glitch/dados-chirp.wav,digital-e-glitch,0.6,0.01,glitch / tecnologia / corte digital,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+digital-e-glitch/erro-digital.wav,digital-e-glitch,0.5,0.01,glitch / tecnologia / corte digital,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+digital-e-glitch/estatica-curta.wav,digital-e-glitch,0.3,0.01,glitch / tecnologia / corte digital,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+digital-e-glitch/estatica-tv.wav,digital-e-glitch,0.8,0.01,glitch / tecnologia / corte digital,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+digital-e-glitch/falha-sistema.wav,digital-e-glitch,1.0,0.01,glitch / tecnologia / corte digital,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+digital-e-glitch/glitch-curto.wav,digital-e-glitch,0.35,0.01,glitch / tecnologia / corte digital,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+digital-e-glitch/glitch-final.wav,digital-e-glitch,0.45,0.01,glitch / tecnologia / corte digital,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+digital-e-glitch/glitch-grave.wav,digital-e-glitch,0.8,0.01,glitch / tecnologia / corte digital,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+digital-e-glitch/glitch-longo.wav,digital-e-glitch,0.9,0.01,glitch / tecnologia / corte digital,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+digital-e-glitch/glitch-metalico.wav,digital-e-glitch,0.55,0.01,glitch / tecnologia / corte digital,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+digital-e-glitch/glitch-voz-digital.wav,digital-e-glitch,0.7,0.01,glitch / tecnologia / corte digital,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+digital-e-glitch/interferencia.wav,digital-e-glitch,1.0,0.01,glitch / tecnologia / corte digital,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+digital-e-glitch/modem-sintetico.wav,digital-e-glitch,1.31,0.01,glitch / tecnologia / corte digital,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+digital-e-glitch/pixellacao.wav,digital-e-glitch,0.65,0.01,glitch / tecnologia / corte digital,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+digital-e-glitch/portal-digital.wav,digital-e-glitch,1.1,0.01,glitch / tecnologia / corte digital,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+digital-e-glitch/repeticao-glitch.wav,digital-e-glitch,0.8,0.01,glitch / tecnologia / corte digital,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+digital-e-glitch/ruido-branco-burst.wav,digital-e-glitch,0.4,0.01,glitch / tecnologia / corte digital,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+digital-e-glitch/scan-digital.wav,digital-e-glitch,0.7,0.01,glitch / tecnologia / corte digital,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+digital-e-glitch/sinal-perdido.wav,digital-e-glitch,1.2,0.01,glitch / tecnologia / corte digital,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+digital-e-glitch/teleporte.wav,digital-e-glitch,0.6,0.01,glitch / tecnologia / corte digital,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+digital-e-glitch/zap-grave.wav,digital-e-glitch,0.4,0.01,glitch / tecnologia / corte digital,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+digital-e-glitch/zap-laser.wav,digital-e-glitch,0.28,0.01,glitch / tecnologia / corte digital,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+camera-e-foto/avanco-filme.wav,camera-e-foto,0.7,0.01,foto / bastidor / registro do momento,-4.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+camera-e-foto/beep-camera.wav,camera-e-foto,0.22,0.01,foto / bastidor / registro do momento,-4.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+camera-e-foto/camera-antiga.wav,camera-e-foto,0.6,0.01,foto / bastidor / registro do momento,-4.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+camera-e-foto/flash-carregando.wav,camera-e-foto,1.2,0.01,foto / bastidor / registro do momento,-4.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+camera-e-foto/flash-disparo.wav,camera-e-foto,0.5,0.01,foto / bastidor / registro do momento,-4.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+camera-e-foto/flash-estroboscopico.wav,camera-e-foto,0.9,0.01,foto / bastidor / registro do momento,-4.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+camera-e-foto/foco-automatico.wav,camera-e-foto,0.35,0.01,foto / bastidor / registro do momento,-4.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+camera-e-foto/foco-confirmado.wav,camera-e-foto,0.28,0.01,foto / bastidor / registro do momento,-4.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+camera-e-foto/foto-final-flash.wav,camera-e-foto,0.8,0.01,foto / bastidor / registro do momento,-4.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+camera-e-foto/gravando-fim.wav,camera-e-foto,0.26,0.01,foto / bastidor / registro do momento,-4.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+camera-e-foto/gravando-inicio.wav,camera-e-foto,0.26,0.01,foto / bastidor / registro do momento,-4.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+camera-e-foto/lente-trocando.wav,camera-e-foto,0.8,0.01,foto / bastidor / registro do momento,-4.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+camera-e-foto/obturador-celular.wav,camera-e-foto,0.18,0.01,foto / bastidor / registro do momento,-4.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+camera-e-foto/obturador-dslr.wav,camera-e-foto,0.28,0.01,foto / bastidor / registro do momento,-4.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+camera-e-foto/obturador-longo.wav,camera-e-foto,1.4,0.01,foto / bastidor / registro do momento,-4.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+camera-e-foto/obturador-rapido-duplo.wav,camera-e-foto,0.4,0.01,foto / bastidor / registro do momento,-4.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+camera-e-foto/obturador-suave.wav,camera-e-foto,0.22,0.01,foto / bastidor / registro do momento,-4.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+camera-e-foto/polaroid-clique.wav,camera-e-foto,0.35,0.01,foto / bastidor / registro do momento,-4.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+camera-e-foto/polaroid-ejetando.wav,camera-e-foto,1.3,0.01,foto / bastidor / registro do momento,-4.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+camera-e-foto/rajada-fotos.wav,camera-e-foto,0.9,0.01,foto / bastidor / registro do momento,-4.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+camera-e-foto/rebobinar-filme.wav,camera-e-foto,1.1,0.01,foto / bastidor / registro do momento,-4.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+camera-e-foto/timer-foto.wav,camera-e-foto,1.8,0.01,foto / bastidor / registro do momento,-4.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+camera-e-foto/tripé-ajuste.wav,camera-e-foto,0.7,0.01,foto / bastidor / registro do momento,-4.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+camera-e-foto/zoom-lente-curto.wav,camera-e-foto,0.4,0.01,foto / bastidor / registro do momento,-4.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+camera-e-foto/zoom-lente.wav,camera-e-foto,0.8,0.01,foto / bastidor / registro do momento,-4.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+dinheiro-e-jogo/bonus.wav,dinheiro-e-jogo,0.9,0.01,dinheiro / jogo / conquista,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+dinheiro-e-jogo/cadeado-destrancando.wav,dinheiro-e-jogo,0.5,0.01,dinheiro / jogo / conquista,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+dinheiro-e-jogo/caixa-registradora.wav,dinheiro-e-jogo,1.0,0.01,dinheiro / jogo / conquista,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+dinheiro-e-jogo/cofre-abrindo.wav,dinheiro-e-jogo,1.1,0.01,dinheiro / jogo / conquista,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+dinheiro-e-jogo/compra-confirmada.wav,dinheiro-e-jogo,0.84,0.01,dinheiro / jogo / conquista,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+dinheiro-e-jogo/contagem-pontos.wav,dinheiro-e-jogo,1.02,0.01,dinheiro / jogo / conquista,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+dinheiro-e-jogo/coracao-extra.wav,dinheiro-e-jogo,0.7,0.01,dinheiro / jogo / conquista,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+dinheiro-e-jogo/derrota.wav,dinheiro-e-jogo,0.9,0.01,dinheiro / jogo / conquista,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+dinheiro-e-jogo/dinheiro-papel.wav,dinheiro-e-jogo,0.6,0.01,dinheiro / jogo / conquista,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+dinheiro-e-jogo/estrela-coletada.wav,dinheiro-e-jogo,0.6,0.01,dinheiro / jogo / conquista,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+dinheiro-e-jogo/jackpot.wav,dinheiro-e-jogo,1.6,0.01,dinheiro / jogo / conquista,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+dinheiro-e-jogo/laser-jogo.wav,dinheiro-e-jogo,0.3,0.01,dinheiro / jogo / conquista,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+dinheiro-e-jogo/level-up.wav,dinheiro-e-jogo,1.0,0.01,dinheiro / jogo / conquista,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+dinheiro-e-jogo/moeda-dupla.wav,dinheiro-e-jogo,1.04,0.01,dinheiro / jogo / conquista,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+dinheiro-e-jogo/moeda-grave.wav,dinheiro-e-jogo,0.52,0.01,dinheiro / jogo / conquista,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+dinheiro-e-jogo/moeda.wav,dinheiro-e-jogo,0.52,0.01,dinheiro / jogo / conquista,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+dinheiro-e-jogo/moedas-caindo.wav,dinheiro-e-jogo,1.1,0.01,dinheiro / jogo / conquista,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+dinheiro-e-jogo/ponto-marcado.wav,dinheiro-e-jogo,0.3,0.01,dinheiro / jogo / conquista,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+dinheiro-e-jogo/power-up.wav,dinheiro-e-jogo,0.7,0.01,dinheiro / jogo / conquista,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+dinheiro-e-jogo/premio-grande.wav,dinheiro-e-jogo,1.8,0.01,dinheiro / jogo / conquista,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+dinheiro-e-jogo/pulo-jogo.wav,dinheiro-e-jogo,0.35,0.01,dinheiro / jogo / conquista,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+dinheiro-e-jogo/recorde.wav,dinheiro-e-jogo,1.3,0.01,dinheiro / jogo / conquista,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+dinheiro-e-jogo/slot-girando.wav,dinheiro-e-jogo,1.2,0.01,dinheiro / jogo / conquista,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+dinheiro-e-jogo/tesouro-abrindo.wav,dinheiro-e-jogo,1.4,0.01,dinheiro / jogo / conquista,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+dinheiro-e-jogo/vitoria-curta.wav,dinheiro-e-jogo,1.2,0.01,dinheiro / jogo / conquista,-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+natureza-e-ambiente/areia-vento.wav,natureza-e-ambiente,2.6,0.973,ambiente natural / fundo de cena,-6.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+natureza-e-ambiente/brisa-manha.wav,natureza-e-ambiente,3.0,1.116,ambiente natural / fundo de cena,-6.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+natureza-e-ambiente/cachoeira.wav,natureza-e-ambiente,3.0,0.684,ambiente natural / fundo de cena,-6.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+natureza-e-ambiente/chuva-forte.wav,natureza-e-ambiente,3.5,2.775,ambiente natural / fundo de cena,-6.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+natureza-e-ambiente/chuva-leve.wav,natureza-e-ambiente,3.5,1.204,ambiente natural / fundo de cena,-6.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+natureza-e-ambiente/chuva-passando.wav,natureza-e-ambiente,4.0,1.263,ambiente natural / fundo de cena,-6.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+natureza-e-ambiente/chuva-telhado.wav,natureza-e-ambiente,3.0,0.645,ambiente natural / fundo de cena,-6.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+natureza-e-ambiente/floresta-ambiente.wav,natureza-e-ambiente,4.0,0.751,ambiente natural / fundo de cena,-6.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+natureza-e-ambiente/fogueira.wav,natureza-e-ambiente,3.0,0.764,ambiente natural / fundo de cena,-6.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+natureza-e-ambiente/folhas-vento.wav,natureza-e-ambiente,2.6,1.202,ambiente natural / fundo de cena,-6.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+natureza-e-ambiente/gotas-agua.wav,natureza-e-ambiente,2.0,0.732,ambiente natural / fundo de cena,-6.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+natureza-e-ambiente/granizo.wav,natureza-e-ambiente,2.4,0.437,ambiente natural / fundo de cena,-6.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+natureza-e-ambiente/lama-passos.wav,natureza-e-ambiente,1.6,0.004,ambiente natural / fundo de cena,-6.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+natureza-e-ambiente/neve-passos.wav,natureza-e-ambiente,1.8,0.846,ambiente natural / fundo de cena,-6.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+natureza-e-ambiente/noite-grilos-ambiente.wav,natureza-e-ambiente,3.0,0.415,ambiente natural / fundo de cena,-6.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+natureza-e-ambiente/onda-mar.wav,natureza-e-ambiente,3.2,1.86,ambiente natural / fundo de cena,-6.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+natureza-e-ambiente/pingo-caverna.wav,natureza-e-ambiente,1.6,0.295,ambiente natural / fundo de cena,-6.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+natureza-e-ambiente/rajada-vento.wav,natureza-e-ambiente,1.8,0.858,ambiente natural / fundo de cena,-6.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+natureza-e-ambiente/rio-correndo.wav,natureza-e-ambiente,3.5,1.981,ambiente natural / fundo de cena,-6.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+natureza-e-ambiente/tempestade.wav,natureza-e-ambiente,4.0,1.463,ambiente natural / fundo de cena,-6.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+natureza-e-ambiente/trovao-final.wav,natureza-e-ambiente,3.4,1.157,ambiente natural / fundo de cena,-6.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+natureza-e-ambiente/trovao-longe.wav,natureza-e-ambiente,2.8,0.41,ambiente natural / fundo de cena,-6.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+natureza-e-ambiente/trovao-perto.wav,natureza-e-ambiente,2.2,0.82,ambiente natural / fundo de cena,-6.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+natureza-e-ambiente/vento-forte.wav,natureza-e-ambiente,3.0,1.036,ambiente natural / fundo de cena,-6.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+natureza-e-ambiente/vento-suave.wav,natureza-e-ambiente,3.0,1.014,ambiente natural / fundo de cena,-6.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+cidade-e-transporte/aviao-passando.wav,cidade-e-transporte,3.0,1.467,cidade / transporte / rua,-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+cidade-e-transporte/buzina-curta.wav,cidade-e-transporte,0.5,0.022,cidade / transporte / rua,-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+cidade-e-transporte/buzina-dupla.wav,cidade-e-transporte,1.84,0.022,cidade / transporte / rua,-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+cidade-e-transporte/buzina-longa.wav,cidade-e-transporte,1.1,0.022,cidade / transporte / rua,-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+cidade-e-transporte/campainha-bicicleta.wav,cidade-e-transporte,0.98,0.003,cidade / transporte / rua,-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+cidade-e-transporte/campainha-porta.wav,cidade-e-transporte,1.41,0.633,cidade / transporte / rua,-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+cidade-e-transporte/carro-passando.wav,cidade-e-transporte,2.2,1.054,cidade / transporte / rua,-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+cidade-e-transporte/carro-rapido.wav,cidade-e-transporte,1.4,0.642,cidade / transporte / rua,-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+cidade-e-transporte/chaves-tilintando.wav,cidade-e-transporte,0.9,0.089,cidade / transporte / rua,-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+cidade-e-transporte/cidade-noite.wav,cidade-e-transporte,3.5,2.897,cidade / transporte / rua,-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+cidade-e-transporte/elevador-ding.wav,cidade-e-transporte,0.9,0.004,cidade / transporte / rua,-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+cidade-e-transporte/freada.wav,cidade-e-transporte,1.0,0.474,cidade / transporte / rua,-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+cidade-e-transporte/helicoptero-longe.wav,cidade-e-transporte,3.0,1.704,cidade / transporte / rua,-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+cidade-e-transporte/metro-chegando.wav,cidade-e-transporte,2.8,1.87,cidade / transporte / rua,-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+cidade-e-transporte/moto-passando.wav,cidade-e-transporte,1.8,0.882,cidade / transporte / rua,-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+cidade-e-transporte/motor-acelerando.wav,cidade-e-transporte,1.8,0.09,cidade / transporte / rua,-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+cidade-e-transporte/motor-ligando.wav,cidade-e-transporte,1.64,0.014,cidade / transporte / rua,-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+cidade-e-transporte/obra-britadeira.wav,cidade-e-transporte,2.0,0.113,cidade / transporte / rua,-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+cidade-e-transporte/onibus-freando.wav,cidade-e-transporte,2.0,0.917,cidade / transporte / rua,-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+cidade-e-transporte/porta-batendo.wav,cidade-e-transporte,0.45,0.005,cidade / transporte / rua,-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+cidade-e-transporte/porta-carro.wav,cidade-e-transporte,0.45,0.005,cidade / transporte / rua,-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+cidade-e-transporte/sirene-ambulancia.wav,cidade-e-transporte,2.6,0.202,cidade / transporte / rua,-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+cidade-e-transporte/sirene-policia.wav,cidade-e-transporte,2.6,0.202,cidade / transporte / rua,-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+cidade-e-transporte/transito-ambiente.wav,cidade-e-transporte,3.5,2.579,cidade / transporte / rua,-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+cidade-e-transporte/trem-passando.wav,cidade-e-transporte,3.2,1.332,cidade / transporte / rua,-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+animais/abelha-zumbido.wav,animais,1.6,0.799,"animal (sintético, estilizado)",-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+animais/baleia-sintetica.wav,animais,2.8,1.501,"animal (sintético, estilizado)",-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+animais/cachorro-latido.wav,animais,0.16,0.006,"animal (sintético, estilizado)",-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+animais/cachorro-latidos.wav,animais,0.64,0.326,"animal (sintético, estilizado)",-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+animais/cavalo-galope.wav,animais,1.8,0.563,"animal (sintético, estilizado)",-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+animais/cavalo-relincho-sintetico.wav,animais,1.1,0.463,"animal (sintético, estilizado)",-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+animais/cigarra.wav,animais,2.2,0.257,"animal (sintético, estilizado)",-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+animais/coruja.wav,animais,1.26,0.802,"animal (sintético, estilizado)",-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+animais/elefante-sintetico.wav,animais,1.4,0.662,"animal (sintético, estilizado)",-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+animais/galo-sintetico.wav,animais,1.1,0.329,"animal (sintético, estilizado)",-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+animais/gato-miado.wav,animais,0.9,0.348,"animal (sintético, estilizado)",-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+animais/gato-ronrono.wav,animais,2.0,0.328,"animal (sintético, estilizado)",-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+animais/grilo-solo.wav,animais,1.8,0.253,"animal (sintético, estilizado)",-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+animais/lobo-uivo-sintetico.wav,animais,2.0,1.094,"animal (sintético, estilizado)",-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+animais/macaco-sintetico.wav,animais,1.1,0.736,"animal (sintético, estilizado)",-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+animais/morcego-cliques.wav,animais,1.0,0.003,"animal (sintético, estilizado)",-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+animais/mosca-zumbido.wav,animais,1.2,0.601,"animal (sintético, estilizado)",-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+animais/ovelha-sintetica.wav,animais,1.0,0.445,"animal (sintético, estilizado)",-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+animais/passaro-canto.wav,animais,1.4,1.223,"animal (sintético, estilizado)",-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+animais/passaro-noturno.wav,animais,1.6,1.409,"animal (sintético, estilizado)",-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+animais/passaro-pio.wav,animais,0.48,0.303,"animal (sintético, estilizado)",-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+animais/passaros-manha.wav,animais,2.6,2.057,"animal (sintético, estilizado)",-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+animais/pato-sintetico.wav,animais,0.84,0.006,"animal (sintético, estilizado)",-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+animais/sapo-coaxo.wav,animais,1.26,0.145,"animal (sintético, estilizado)",-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+animais/vaca-sintetica.wav,animais,1.3,0.589,"animal (sintético, estilizado)",-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+voz-e-corpo/aplauso-final.wav,voz-e-corpo,2.0,0.263,"corpo / gesto humano (sintético, sem voz real)",-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+voz-e-corpo/assobio-melodia.wav,voz-e-corpo,1.4,0.51,"corpo / gesto humano (sintético, sem voz real)",-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+voz-e-corpo/assobio.wav,voz-e-corpo,0.9,0.446,"corpo / gesto humano (sintético, sem voz real)",-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+voz-e-corpo/batida-coracao-rapida.wav,voz-e-corpo,2.0,0.004,"corpo / gesto humano (sintético, sem voz real)",-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+voz-e-corpo/batida-coracao.wav,voz-e-corpo,2.88,0.004,"corpo / gesto humano (sintético, sem voz real)",-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+voz-e-corpo/batida-peito.wav,voz-e-corpo,0.4,0.003,"corpo / gesto humano (sintético, sem voz real)",-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+voz-e-corpo/beijo-pop.wav,voz-e-corpo,0.18,0.004,"corpo / gesto humano (sintético, sem voz real)",-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+voz-e-corpo/bocejo-sintetico.wav,voz-e-corpo,1.4,0.603,"corpo / gesto humano (sintético, sem voz real)",-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+voz-e-corpo/engolir-sintetico.wav,voz-e-corpo,0.68,0.155,"corpo / gesto humano (sintético, sem voz real)",-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+voz-e-corpo/espirro-sintetico.wav,voz-e-corpo,0.62,0.184,"corpo / gesto humano (sintético, sem voz real)",-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+voz-e-corpo/estalo-dedos.wav,voz-e-corpo,0.09,0.004,"corpo / gesto humano (sintético, sem voz real)",-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+voz-e-corpo/estalo-lingua.wav,voz-e-corpo,0.09,0.004,"corpo / gesto humano (sintético, sem voz real)",-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+voz-e-corpo/estomago-ronco.wav,voz-e-corpo,1.1,0.63,"corpo / gesto humano (sintético, sem voz real)",-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+voz-e-corpo/grito-sintetico.wav,voz-e-corpo,0.9,0.356,"corpo / gesto humano (sintético, sem voz real)",-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+voz-e-corpo/hum-cantarolado.wav,voz-e-corpo,1.52,0.18,"corpo / gesto humano (sintético, sem voz real)",-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+voz-e-corpo/palma-unica.wav,voz-e-corpo,0.14,0.006,"corpo / gesto humano (sintético, sem voz real)",-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+voz-e-corpo/palmas.wav,voz-e-corpo,1.4,0.044,"corpo / gesto humano (sintético, sem voz real)",-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+voz-e-corpo/passos-concreto.wav,voz-e-corpo,1.6,1.204,"corpo / gesto humano (sintético, sem voz real)",-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+voz-e-corpo/passos-madeira.wav,voz-e-corpo,1.6,1.204,"corpo / gesto humano (sintético, sem voz real)",-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+voz-e-corpo/respiracao.wav,voz-e-corpo,2.0,0.798,"corpo / gesto humano (sintético, sem voz real)",-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+voz-e-corpo/risada-sintetica.wav,voz-e-corpo,1.05,0.061,"corpo / gesto humano (sintético, sem voz real)",-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+voz-e-corpo/soluco-sintetico.wav,voz-e-corpo,0.84,0.004,"corpo / gesto humano (sintético, sem voz real)",-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+voz-e-corpo/suspiro-sintetico.wav,voz-e-corpo,1.2,0.499,"corpo / gesto humano (sintético, sem voz real)",-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+voz-e-corpo/sussurro-ruido.wav,voz-e-corpo,1.4,0.751,"corpo / gesto humano (sintético, sem voz real)",-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+voz-e-corpo/tosse-sintetica.wav,voz-e-corpo,0.6,0.294,"corpo / gesto humano (sintético, sem voz real)",-5.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+musica-e-instrumentos/baixo-808.wav,musica-e-instrumentos,1.4,0.01,instrumento / stinger musical (sintetizado),-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+musica-e-instrumentos/baixo-nota.wav,musica-e-instrumentos,1.0,0.01,instrumento / stinger musical (sintetizado),-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+musica-e-instrumentos/bateria-bumbo.wav,musica-e-instrumentos,0.45,0.01,instrumento / stinger musical (sintetizado),-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+musica-e-instrumentos/bateria-caixa.wav,musica-e-instrumentos,0.28,0.01,instrumento / stinger musical (sintetizado),-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+musica-e-instrumentos/bateria-chimbal-aberto.wav,musica-e-instrumentos,0.5,0.01,instrumento / stinger musical (sintetizado),-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+musica-e-instrumentos/bateria-chimbal-fechado.wav,musica-e-instrumentos,0.07,0.01,instrumento / stinger musical (sintetizado),-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+musica-e-instrumentos/bateria-tom.wav,musica-e-instrumentos,0.6,0.01,instrumento / stinger musical (sintetizado),-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+musica-e-instrumentos/cordas-pad.wav,musica-e-instrumentos,2.4,0.01,instrumento / stinger musical (sintetizado),-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+musica-e-instrumentos/harpa-arpejo.wav,musica-e-instrumentos,1.6,0.01,instrumento / stinger musical (sintetizado),-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+musica-e-instrumentos/piano-acorde-do.wav,musica-e-instrumentos,1.8,0.01,instrumento / stinger musical (sintetizado),-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+musica-e-instrumentos/piano-do-agudo.wav,musica-e-instrumentos,1.4,0.005,nota de piano (sintetizada),-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+musica-e-instrumentos/piano-do.wav,musica-e-instrumentos,1.4,0.005,nota de piano (sintetizada),-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+musica-e-instrumentos/piano-fa.wav,musica-e-instrumentos,1.4,0.005,nota de piano (sintetizada),-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+musica-e-instrumentos/piano-la.wav,musica-e-instrumentos,1.4,0.005,nota de piano (sintetizada),-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+musica-e-instrumentos/piano-mi.wav,musica-e-instrumentos,1.4,0.005,nota de piano (sintetizada),-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+musica-e-instrumentos/piano-re.wav,musica-e-instrumentos,1.4,0.005,nota de piano (sintetizada),-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+musica-e-instrumentos/piano-si.wav,musica-e-instrumentos,1.4,0.005,nota de piano (sintetizada),-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+musica-e-instrumentos/piano-sol.wav,musica-e-instrumentos,1.4,0.005,nota de piano (sintetizada),-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+musica-e-instrumentos/prato-crash.wav,musica-e-instrumentos,1.6,0.01,instrumento / stinger musical (sintetizado),-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+musica-e-instrumentos/sintetizador-pad.wav,musica-e-instrumentos,2.4,0.01,instrumento / stinger musical (sintetizado),-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+musica-e-instrumentos/stinger-orquestral.wav,musica-e-instrumentos,1.4,0.01,instrumento / stinger musical (sintetizado),-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+musica-e-instrumentos/trompete-nota.wav,musica-e-instrumentos,1.1,0.01,instrumento / stinger musical (sintetizado),-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+musica-e-instrumentos/violao-acorde.wav,musica-e-instrumentos,1.6,0.01,instrumento / stinger musical (sintetizado),-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+musica-e-instrumentos/violao-dedilhado.wav,musica-e-instrumentos,2.88,0.01,instrumento / stinger musical (sintetizado),-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+musica-e-instrumentos/xilofone-nota.wav,musica-e-instrumentos,0.8,0.01,instrumento / stinger musical (sintetizado),-3.0,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+cinema-e-trailer/batida-trailer.wav,cinema-e-trailer,2.76,0.02,trailer / cinema / momento épico,-1.5,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+cinema-e-trailer/boom-trailer.wav,cinema-e-trailer,3.4,0.02,trailer / cinema / momento épico,-1.5,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+cinema-e-trailer/braam-curto.wav,cinema-e-trailer,1.4,0.02,trailer / cinema / momento épico,-1.5,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+cinema-e-trailer/braam-grave.wav,cinema-e-trailer,2.6,0.02,trailer / cinema / momento épico,-1.5,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+cinema-e-trailer/corda-dissonante.wav,cinema-e-trailer,2.2,0.02,trailer / cinema / momento épico,-1.5,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+cinema-e-trailer/coro-sintetico.wav,cinema-e-trailer,2.8,0.02,trailer / cinema / momento épico,-1.5,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+cinema-e-trailer/drone-sombrio.wav,cinema-e-trailer,3.2,0.02,trailer / cinema / momento épico,-1.5,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+cinema-e-trailer/drone-tensao.wav,cinema-e-trailer,3.0,0.02,trailer / cinema / momento épico,-1.5,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+cinema-e-trailer/final-epico.wav,cinema-e-trailer,3.9,0.02,trailer / cinema / momento épico,-1.5,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+cinema-e-trailer/hit-reverso.wav,cinema-e-trailer,1.7,0.02,trailer / cinema / momento épico,-1.5,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+cinema-e-trailer/hit-trailer.wav,cinema-e-trailer,2.4,0.02,trailer / cinema / momento épico,-1.5,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+cinema-e-trailer/impacto-eco.wav,cinema-e-trailer,3.2,0.02,trailer / cinema / momento épico,-1.5,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+cinema-e-trailer/metal-gongo.wav,cinema-e-trailer,3.0,0.02,trailer / cinema / momento épico,-1.5,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+cinema-e-trailer/passos-corredor.wav,cinema-e-trailer,2.2,0.02,trailer / cinema / momento épico,-1.5,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+cinema-e-trailer/porta-cinema.wav,cinema-e-trailer,1.54,0.02,trailer / cinema / momento épico,-1.5,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+cinema-e-trailer/pulso-tensao.wav,cinema-e-trailer,2.4,0.02,trailer / cinema / momento épico,-1.5,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+cinema-e-trailer/raspagem-metal.wav,cinema-e-trailer,1.4,0.02,trailer / cinema / momento épico,-1.5,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+cinema-e-trailer/relogio-tensao.wav,cinema-e-trailer,2.4,0.02,trailer / cinema / momento épico,-1.5,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+cinema-e-trailer/revelacao-brilho.wav,cinema-e-trailer,1.8,0.02,trailer / cinema / momento épico,-1.5,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+cinema-e-trailer/riser-trailer.wav,cinema-e-trailer,3.0,2.95,trailer / cinema / momento épico,-1.5,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+cinema-e-trailer/sino-grave-cinema.wav,cinema-e-trailer,3.2,0.02,trailer / cinema / momento épico,-1.5,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+cinema-e-trailer/slam-final.wav,cinema-e-trailer,3.6,0.02,trailer / cinema / momento épico,-1.5,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+cinema-e-trailer/sub-drop.wav,cinema-e-trailer,2.0,0.02,trailer / cinema / momento épico,-1.5,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+cinema-e-trailer/vento-sombrio.wav,cinema-e-trailer,3.0,0.02,trailer / cinema / momento épico,-1.5,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause
+cinema-e-trailer/whoosh-hit.wav,cinema-e-trailer,2.2,0.72,trailer / cinema / momento épico,-1.5,48000,1,16,sintetizado por código (scripts/make_sfx_library.py),MIT + Commons Clause

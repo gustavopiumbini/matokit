@@ -1,0 +1,23 @@
+# downloads opcionais CC0 (baixe com scripts/fetch_cc0_assets.py)
+assets/cc0/
+# renders e trabalhos do usuário
+renders/
+exportados/
+bruto/
+*.mp4
+*.mov
+*.mkv
+# python
+__pycache__/
+*.pyc
+.venv/
+# node / navegador
+node_modules/
+.playwright/
+# sistema/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+# blender
+*.blend1
